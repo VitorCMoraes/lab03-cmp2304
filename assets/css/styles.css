@@ -1,0 +1,40 @@
+/* Offset do navbar fixo */
+body { padding-top: 70px; background-color: #f8f9fa; }
+
+/* Animação nas section-pages */
+.section-page { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { 
+  from { opacity: 0; transform: translateY(8px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+/* Estrelas de avaliação */
+.star-filled { color: #f5c518; }
+.star-empty { color: #ccc; }
+
+/* Certificado */
+.certificado-container {
+  border: 8px double #c8a951;
+  padding: 40px;
+  text-align: center;
+  background: #fffdf5;
+  font-family: Georgia, serif;
+}
+.certificado-titulo { font-size: 2rem; color: #8B6914; letter-spacing: 3px; text-transform: uppercase; }
+.certificado-nome { font-size: 2.5rem; font-style: italic; border-bottom: 2px solid #c8a951; display: inline-block; padding-bottom: 5px; margin: 20px 0; }
+.certificado-codigo { font-family: monospace; background: #f0f0f0; padding: 8px 16px; border-radius: 4px; display: inline-block; margin-top: 30px; letter-spacing: 1px; }
+
+/* Cards de plano */
+.plano-card { transition: transform 0.2s; cursor: pointer; height: 100%; }
+.plano-card:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important; }
+.plano-card.selecionado { border: 2px solid #0d6efd !important; background-color: #f8fbff; }
+
+/* Utilitários visuais para cards */
+.card-icon { font-size: 2.5rem; opacity: 0.8; }
+.trilha-card { transition: transform 0.2s; }
+.trilha-card:hover { transform: translateY(-3px); }
+
+@media print {
+  body > *:not(.certificado-container) { display: none; }
+  .certificado-container { border: 8px double #c8a951 !important; }
+}
